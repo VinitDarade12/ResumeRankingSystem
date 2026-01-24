@@ -7,6 +7,9 @@ It goes beyond simple keyword matching by understanding the semantic meaning of 
 [Streamlit](https://img.shields.io/badge/Streamlit-App-ff4b4b)
 [AI](https://img.shields.io/badge/AI-SBERT-orange)
 
+App is ready at: 
+http://localhost:8506
+
 🌟 Key Features
 
 🧠 Semantic Search**: Uses `all-MiniLM-L6-v2` (Sentence-Transformers) to understand context (e.g., knows that "ML" is related to "Machine Learning").
@@ -77,4 +80,4 @@ On the very first run, the application will download the `all-MiniLM-L6-v2` AI m
 Contributions are welcome! Feel free to submit a Pull Request.
 
 📄 License
-This project is open-source and available under the [MIT License](LICENSE).
+This project is open-source.
